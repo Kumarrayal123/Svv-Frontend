@@ -1,12 +1,12 @@
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || "http://localhost:5001/api";
+  import.meta.env.VITE_API_BASE_URL || "https://backend.svvclinic.com/api";
 
 // ─────────────────────────────────────────────────────────────
 // Doctors API (clientId based)
 // ─────────────────────────────────────────────────────────────
 export const DEFAULT_CLIENT_ID = "CLI-2026-0001";
 export const DOCTORS_API_BASE_URL =
-  import.meta.env.VITE_DOCTORS_API_BASE_URL || "http://localhost:5000/api";
+  import.meta.env.VITE_DOCTORS_API_BASE_URL || "https://backend.svvclinic.com/api";
 
 export function getTimelyDoctorsApiUrl(clientId = DEFAULT_CLIENT_ID) {
   return `${DOCTORS_API_BASE_URL}/doctors/getalldoctors?clientId=${encodeURIComponent(clientId)}`;
@@ -14,7 +14,7 @@ export function getTimelyDoctorsApiUrl(clientId = DEFAULT_CLIENT_ID) {
 
 /**
  * Fetch doctors for a given clientId from:
- * GET http://localhost:5000/api/doctors/getalldoctors?clientId=CLI-2026-0001
+ * GET https://backend.svvclinic.com/api/doctors/getalldoctors?clientId=CLI-2026-0001
  */
 export async function fetchDoctorsFromTimelyApi(clientId = DEFAULT_CLIENT_ID) {
   const url = getTimelyDoctorsApiUrl(clientId);

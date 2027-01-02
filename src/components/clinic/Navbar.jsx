@@ -73,28 +73,27 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a
-            href={clinic.phoneHref}
-            className="hidden items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-bold text-primary transition-colors hover:bg-accent sm:inline-flex"
-            aria-label={`Call ${clinic.name} at ${clinic.phoneDisplay}`}
-          >
-            <Phone className="h-4 w-4" aria-hidden="true" />
-            Call Now
-          </a>
-          <a href="/#appointment" className="btn-primary hidden px-5 py-2 sm:inline-flex">
-            Book Appointment
-          </a>
-          <button
-            type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full text-foreground transition-colors hover:bg-accent lg:hidden"
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
-            onClick={() => setOpen((v) => !v)}
-          >
-            {open ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
-          </button>
-        </div>
+  <a
+    href="https://www.timelyhealth.in/employee-login"
+    className="hidden items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-bold text-primary transition-colors hover:bg-accent sm:inline-flex"
+    aria-label="Employee Login"
+  >
+    Login
+  </a>
+  <a href="/#appointment" className="btn-primary hidden px-5 py-2 sm:inline-flex">
+    Book Appointment
+  </a>
+  <button
+    type="button"
+    className="inline-flex h-10 w-10 items-center justify-center rounded-full text-foreground transition-colors hover:bg-accent lg:hidden"
+    aria-expanded={open}
+    aria-controls="mobile-menu"
+    aria-label={open ? "Close menu" : "Open menu"}
+    onClick={() => setOpen((v) => !v)}
+  >
+    {open ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
+  </button>
+</div>
       </nav>
 
       {open && (
